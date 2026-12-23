@@ -176,5 +176,5 @@ Iceberg tables supports branches & tags, the details around the feature can be r
 
 Iceberg tables managed by the Hive Metastore can also be populated by external tools that write directly to object storage and register metadata through the Hive Metastore Thrift API. Tables written this way are queryable by Hive like any other Iceberg table.
 
-For example, [OLake Go](https://olake.io/docs/writers/iceberg/catalog/hive/), an open-source extract and load tool, can replicate operational databases into Iceberg tables on S3 and register them in the Hive Metastore.
+For example, [OLake Go](https://olake.io/docs/writers/iceberg/catalog/hive/), an open-source EL (Extract-Load) platform that writes Apache Iceberg tables or Parquet files to object storage, can replicate operational databases into Iceberg tables and register them in the Hive Metastore.
 
